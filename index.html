@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Flights</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Load your stylesheet from the /css folder -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Root element where the React app will be mounted -->
+    <div id="root"></div>
+
+    <!--
+      We use React 17 UMD builds so ReactDOM.render in your helper.js works.
+      (React 18 uses createRoot instead of render.)
+    -->
+    <script
+      src="https://unpkg.com/react@17/umd/react.development.js"
+      crossorigin
+    ></script>
+    <script
+      src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"
+      crossorigin
+    ></script>
+
+    <!--
+      Babel Standalone transpiles JSX in the browser.
+      Keep this only for simple demos; for production, use a build step (Vite/Webpack).
+    -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!--
+      Load your React code (contains JSX).
+      The type="text/babel" tells Babel to transpile this script on the fly.
+      The path ./js/helper.js must match your folder structure.
+    -->
+    <script type="text/babel" src="./js/helper.js"></script>
+  </body>
+</html>
